@@ -7,7 +7,7 @@
 <div align="center">
   <!-- Title -->
   <h1>Hi 👋, I'm Fahmidur Rahaman Shanto</h1>
-  <h3>A passionate MERN Stack Developer from Bangladesh</h3>
+  <h3>A passionate Full Stack Developer (Web, Android) from Bangladesh</h3>
   
   <!-- Profile Views -->
   <p>
@@ -16,8 +16,8 @@
   
   <!-- Badges -->
   <p>
+    <img src="https://img.shields.io/badge/Full%20Stack-Web%20%26%20Android-764ba2?style=for-the-badge&logo=react&logoColor=white" alt="Full Stack Web & Android" />
     <img src="https://img.shields.io/badge/MERN-Stack-00ff9d?style=for-the-badge&logo=react&logoColor=white" alt="MERN Stack" />
-    <img src="https://img.shields.io/badge/Full-Stack-764ba2?style=for-the-badge&logo=fullstack&logoColor=white" alt="Full Stack" />
     <img src="https://img.shields.io/badge/JavaScript-Expert-yellow?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   </p>
 
@@ -46,17 +46,22 @@
 
 ## 💫 About Me
 
-- 🔭 I'm currently working on **MERN Stack Projects**
-- 🌱 I'm currently learning **Advanced React & Node.js**
-- 👯 I'm looking to collaborate on **Open Source Projects**
-- 💬 Ask me about **React, Node.js, MongoDB, Express**
-- 📫 How to reach me: **fahmidurrahamanshanto@gmail.com**
-- ⚡ Fun fact: **There are two ways to write error-free programs; only the third one works**
+I'm a **Full Stack Developer (Web & Android)** based in Bangladesh, currently working as a Software Developer at **Albab AI**. I build scalable, user-focused products across the stack, from responsive web interfaces to cross-platform mobile apps and the APIs and databases behind them.
+
+- 💼 **Current focus:** Developing full stack web and Android applications with React, Next.js, React Native (Expo), Node.js and Express
+- 🧰 **Core expertise:** JavaScript, React, Next.js, Tailwind CSS, REST APIs, MongoDB, PostgreSQL and SQL, Firebase, and Odoo frontend development with OWL.js
+- 🐧 **Environment:** Comfortable working in Linux (Ubuntu), with Git, Docker and Bash in daily workflows
+- 🌱 **Currently deepening:** System design, database optimization and advanced React and Node.js patterns
+- 🤝 **Open to:** Open source collaboration and new full stack development opportunities
+- 💬 **Ask me about:** React, Next.js, React Native, Node.js, MongoDB, PostgreSQL, Odoo
+- 📫 **Reach me at:** fahmidurrahamanshanto@gmail.com
+- ⚡ **Fun fact:** There are two ways to write error-free programs; only the third one works
 
 ## 🛠️ Tech Stack
 
 ### Frontend
 ![React](https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=white&style=for-the-badge&logoWidth=30)
+![Next.js](https://img.shields.io/badge/-Next.js-000000?logo=nextdotjs&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Redux](https://img.shields.io/badge/-Redux-764ABC?logo=redux&logoColor=white&style=for-the-badge&logoWidth=30)
 ![React Router](https://img.shields.io/badge/-React_Router-CA4245?logo=react-router&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Context API](https://img.shields.io/badge/-Context_API-61DAFB?logo=react&logoColor=white&style=for-the-badge&logoWidth=30)
@@ -67,19 +72,34 @@
 ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white&style=for-the-badge&logoWidth=30)
 ![TailwindCSS](https://img.shields.io/badge/-TailwindCSS-38B2AC?logo=tailwindcss&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?logo=bootstrap&logoColor=white&style=for-the-badge&logoWidth=30)
+![Odoo Frontend](https://img.shields.io/badge/-Odoo_Frontend-714B67?logo=odoo&logoColor=white&style=for-the-badge&logoWidth=30)
+![OWL.js](https://img.shields.io/badge/-OWL.js-714B67?logo=odoo&logoColor=white&style=for-the-badge&logoWidth=30)
+
+### Mobile (Android)
+![React Native](https://img.shields.io/badge/-React_Native-61DAFB?logo=react&logoColor=white&style=for-the-badge&logoWidth=30)
+![Expo](https://img.shields.io/badge/-Expo-000020?logo=expo&logoColor=white&style=for-the-badge&logoWidth=30)
+![Android](https://img.shields.io/badge/-Android-3DDC84?logo=android&logoColor=white&style=for-the-badge&logoWidth=30)
 
 ### Backend
 ![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Express.js](https://img.shields.io/badge/-Express-000000?logo=express&logoColor=white&style=for-the-badge&logoWidth=30)
 ![REST API](https://img.shields.io/badge/-REST_API-007ACC?style=for-the-badge&logoWidth=30)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge&logoWidth=30)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black&style=for-the-badge&logoWidth=30)
 ![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge&logoWidth=30)
 ![.NET](https://img.shields.io/badge/-.NET-512BD4?logo=.net&logoColor=white&style=for-the-badge&logoWidth=30)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Odoo](https://img.shields.io/badge/-Odoo-714B67?logo=odoo&logoColor=white&style=for-the-badge&logoWidth=30)
 
-### Tools
+### Databases
+![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=for-the-badge&logoWidth=30)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?logo=postgresql&logoColor=white&style=for-the-badge&logoWidth=30)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white&style=for-the-badge&logoWidth=30)
+![Relational Databases](https://img.shields.io/badge/-Relational_Databases-336791?logo=postgresql&logoColor=white&style=for-the-badge&logoWidth=30)
+![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black&style=for-the-badge&logoWidth=30)
+
+### Tools & Platforms
 ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=for-the-badge&logoWidth=30)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black&style=for-the-badge&logoWidth=30)
+![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?logo=ubuntu&logoColor=white&style=for-the-badge&logoWidth=30)
 ![VS Code](https://img.shields.io/badge/-VSCode-007ACC?logo=visual-studio-code&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Cursor](https://img.shields.io/badge/-Cursor-000000?logo=cursor&logoColor=white&style=for-the-badge&logoWidth=30)
 ![Qoder](https://img.shields.io/badge/-Qoder-000000?style=for-the-badge&logoWidth=30)
@@ -134,8 +154,8 @@
     <td style="padding: 20px; border: 2px solid #00ff9d; border-radius: 10px; background-color: #20232a; width: 33%; vertical-align: top;">
       <h3 style="color: #00ff9d; text-align: center;">🚀 Currently Working On:</h3>
       <ul style="text-align: left; color: white; list-style-type: none; padding: 0;">
-        <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔸</span> MERN Stack Applications</li>
-        <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔸</span> React Projects</li>
+        <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔸</span> Full Stack Web Applications</li>
+        <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔸</span> Android Apps (React Native / Expo)</li>
         <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔸</span> Node.js Backend APIs</li>
       </ul>
     </td>
@@ -144,7 +164,7 @@
       <ul style="text-align: left; color: white; list-style-type: none; padding: 0;">
         <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔹</span> Advanced JavaScript</li>
         <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔹</span> System Design</li>
-        <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔹</span> Database Optimization</li>
+        <li style="margin: 10px 0; padding-left: 25px; position: relative;"><span style="position: absolute; left: 0;">🔹</span> Database Optimization (SQL & PostgreSQL)</li>
       </ul>
     </td>
     <td style="padding: 20px; border: 2px solid #ff6b6b; border-radius: 10px; background-color: #20232a; width: 33%; vertical-align: top;">
@@ -162,7 +182,7 @@
 
 <div align="center">
   <p>
-    <a href="mailto:fahmidurrahaman1@gmail.com">
+    <a href="mailto:fahmidurrahamanshanto@gmail.com">
       <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
     </a>
     <a href="https://www.linkedin.com/in/fahmidurshanto">
